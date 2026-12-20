@@ -1,0 +1,8 @@
+# Everything ultimately consolidated by an entity named BNP PARIBAS (two LEIs
+# carry that name), with each subsidiary's country. Starts from a name lookup.
+SELECT ?p ?s ?c WHERE {
+  ?p <name> "BNP PARIBAS" .
+  ?s <IS_ULTIMATELY_CONSOLIDATED_BY> ?p .
+  ?s <country> ?c .
+  ?s <category> "GENERAL" .
+}

@@ -1,0 +1,8 @@
+# Irish-registered subsidiaries headquartered in the same country as their
+# direct parent's headquarters (a join on an attribute VALUE, not an LEI).
+SELECT ?a ?p ?h WHERE {
+  ?a <IS_DIRECTLY_CONSOLIDATED_BY> ?p .
+  ?a <country> "IE" .
+  ?a <hq_country> ?h .
+  ?p <hq_country> ?h .
+}

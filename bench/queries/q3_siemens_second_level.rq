@@ -1,0 +1,6 @@
+# Siemens AG: subsidiaries of its direct subsidiaries, with their country.
+SELECT ?a ?b ?c WHERE {
+  ?b <IS_DIRECTLY_CONSOLIDATED_BY> "W38RGI023J3WT1HWRP32" .
+  ?a <IS_DIRECTLY_CONSOLIDATED_BY> ?b .
+  ?a <country> ?c .
+}

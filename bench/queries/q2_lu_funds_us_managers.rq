@@ -1,0 +1,7 @@
+# Luxembourg funds managed by US fund managers.
+SELECT ?f ?m WHERE {
+  ?f <IS_FUND-MANAGED_BY> ?m .
+  ?f <country> "LU" .
+  ?f <category> "FUND" .
+  ?m <country> "US" .
+}

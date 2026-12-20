@@ -1,0 +1,6 @@
+# French entities whose ultimate parent is a US entity.
+SELECT ?a ?b WHERE {
+  ?a <IS_ULTIMATELY_CONSOLIDATED_BY> ?b .
+  ?a <country> "FR" .
+  ?b <country> "US" .
+}
