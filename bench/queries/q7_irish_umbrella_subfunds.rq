@@ -1,0 +1,6 @@
+# Sub-funds of umbrella funds under Irish jurisdiction, with sub-fund names.
+SELECT ?sf ?u ?n WHERE {
+  ?sf <IS_SUBFUND_OF> ?u .
+  ?u <jurisdiction> "IE" .
+  ?sf <name> ?n .
+}

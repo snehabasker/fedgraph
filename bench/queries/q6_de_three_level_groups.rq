@@ -1,0 +1,8 @@
+# Three-level chains whose top is both the grandparent and the ultimate
+# parent, for German ultimate parents (a cycle-closing pattern).
+SELECT ?a ?b ?c WHERE {
+  ?a <IS_DIRECTLY_CONSOLIDATED_BY> ?b .
+  ?b <IS_DIRECTLY_CONSOLIDATED_BY> ?c .
+  ?a <IS_ULTIMATELY_CONSOLIDATED_BY> ?c .
+  ?c <country> "DE" .
+}
